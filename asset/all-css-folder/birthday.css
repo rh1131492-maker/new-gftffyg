@@ -1,0 +1,309 @@
+
+/* .product-section {
+  padding: 60px 10%;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 40px;
+  color: #8b5a2b;
+}
+
+.card-wrapper {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  height: 300px;
+
+}
+
+.cake-card {
+  background: #fff;
+  border-radius: 10px;
+  height: 400px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  transition: transform 0.4s, box-shadow 0.4s;
+
+}
+
+.cake-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+.cake-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.cake-content {
+  padding: 20px;
+  text-align: center;
+}
+
+.cake-content h3 {
+  color: #8b5a2b;
+  margin-bottom: 8px;
+}
+
+.tag {
+  display: inline-block;
+  background: #ffda21;
+  color: #fff;
+  font-size: 12px;
+  padding: 4px 10px;
+  border-radius: 20px;
+  margin-bottom: 10px;
+}
+.eggles{
+    display: inline-block;
+  background: #ff000086;
+  color: #fff;
+  font-size: 12px;
+  padding: 4px 10px;
+  border-radius: 20px;
+  margin-bottom: 10px;
+
+}
+.about {
+  font-size: 14px;
+  color: #555;
+  margin: 12px 0 18px;
+}
+
+.cake-content button {
+  background: #8b5a2b;
+  color: #fff;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.cake-content button:hover {
+  background: #6f451f;
+}
+
+/* 📱 Responsive */
+/* @media (max-width: 900px) {
+  .card-wrapper {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .card-wrapper {
+    grid-template-columns: 1fr;
+  }
+
+  .section-title {
+    font-size: 28px;
+  }
+} */ */
+
+
+
+
+
+
+
+
+
+
+
+
+/* 
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #f8f8f8;
+}
+
+.cake-section {
+  padding: 60px 5%;
+  text-align: center;
+}
+
+.cake-section h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+  color: #333;
+}
+
+.cake-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.cake-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+  cursor: pointer;
+}
+
+.cake-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.cake-card:hover img,
+.cake-card:active img {
+  transform: scale(1.1);
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: 0.4s ease;
+}
+
+.cake-card:hover .overlay,
+.cake-card:active .overlay {
+  opacity: 1;
+}
+
+.overlay h3 {
+  color: #fff;
+  font-size: 22px;
+  letter-spacing: 1px;
+} */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+a{
+  text-decoration: none;
+  color: #fff;
+}
+a:hover{
+  color:#ffea02;
+}
+
+
+.product-section {
+  padding: 60px 10%;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 40px;
+  color: #8b5a2b;
+}
+
+.card-wrapper {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  height: 900px;
+
+}
+
+.cake-card {
+  background: #fff;
+  border-radius: 10px;
+  height: 400px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  transition: transform 0.4s, box-shadow 0.4s;
+
+}
+
+.cake-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+.cake-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.cake-content {
+  padding: 20px;
+  text-align: center;
+}
+
+.cake-content h3 {
+  color: #8b5a2b;
+  margin-bottom: 8px;
+}
+
+.tag {
+  display: inline-block;
+  background: #ffea02;
+  color: #6f6f6f;
+  font-size: 12px;
+  padding: 4px 10px;
+  border-radius: 20px;
+  margin-bottom: 10px;
+}
+.eggles{
+    display: inline-block;
+  background: #4cff06d6;
+  color: #fff;
+  font-size: 12px;
+  padding: 4px 10px;
+  border-radius: 20px;
+  margin-bottom: 10px;
+
+}
+.about {
+  font-size: 14px;
+  color: #555;
+  margin: 12px 0 18px;
+}
+
+.cake-content button {
+  background: #8b5a2b;
+  color: #fff;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.cake-content button:hover {
+  background: #6f451f;
+}
+
+/* 📱 Responsive */
+@media (max-width: 900px) {
+  .card-wrapper {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .card-wrapper {
+    grid-template-columns: 1fr;
+  }
+
+  .section-title {
+    font-size: 28px;
+  }
+}
+

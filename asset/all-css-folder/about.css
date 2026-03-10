@@ -1,0 +1,47 @@
+
+/* Dream Full of Deliciousness */
+
+
+
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Poppins:wght@300;400&display=swap');
+
+:root { --brown: #634221; --light-brown: #bfa07a; }
+/* body { font-family: 'Poppins', sans-serif; margin: 0; line-height: 1.6; color: #444; } */
+
+/* Utilities */
+.container { max-width: 1200px; margin: auto; padding: 0 20px; }
+.section-padding { padding: 60px 0; }
+.header-center { text-align: center; margin-bottom: 40px; }
+.cursive-title { font-size: 42px; color: var(--brown); margin: 0; }
+/* .cursive-subtitle { font-family: 'Dancing Script', cursive; font-size: 28px; color: var(--brown); } */
+/* .cursive-small { font-family: 'Dancing Script', cursive; font-size: 22px; color: var(--brown); margin: 10px 0; } */
+
+/* Layouts */
+.flex-row { display: flex; align-items: center; gap: 40px; }
+.grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 25px; }
+.col-6 { flex: 1; }
+
+/* Components */
+.rounded-img { width: 100%; border-radius: 8px; display: block; }
+.feature-card img { width: 100%; height: 200px; object-fit: cover; border-radius: 4px; }
+.team-img-wrapper { 
+    width: 200px; height: 200px; margin: auto; 
+    border: 5px solid var(--brown); border-radius: 50%; 
+    overflow: hidden; transition: 0.4s;
+}
+.team-img-wrapper img { width: 100%; height: 100%; object-fit: cover; }
+.team-item { text-align: center; transition: 0.3s; }
+.role { color: var(--light-brown); font-size: 14px; font-weight: bold; margin-top: -10px; }
+
+/* Hover Effects */
+.hover-zoom img:hover { transform: scale(1.03); transition: 0.5s; }
+.team-item:hover .team-img-wrapper { transform: translateY(-10px); border-color: var(--light-brown); }
+.feature-card:hover { opacity: 0.9; cursor: pointer; }
+
+/* Responsive */
+@media (max-width: 768px) {
+    .flex-row { flex-direction: column; text-align: center; }
+    .reverse-mobile { flex-direction: column-reverse; }
+    .cursive-title { font-size: 32px; }
+}
+/* Dream Full of Deliciousness end  */

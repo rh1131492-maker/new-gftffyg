@@ -1,0 +1,236 @@
+
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+    font-family: 'Brush Script MT', cursive;
+    
+}
+/* 
+body{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  background:#fff;
+} */
+
+
+
+#hello{
+  text-align:center;
+  margin-bottom:20px;
+  color:#c5bbb1;
+  font-family: cursive;
+  background-color: #6b3e12;
+}
+
+#card{
+  display:flex;
+  gap:20px;
+  flex-wrap:wrap;
+  justify-content:center;
+  
+}
+
+.card{
+  width:300px;
+}
+
+.img-box{
+  position:relative;
+  overflow:hidden;
+}
+
+.img-box img{
+  width:100%;
+  display:block;
+}
+
+.icons{
+  position:absolute;
+  bottom:20px;
+  left:50%;
+  transform:translateX(-50%);
+  display:flex;
+  gap:15px;
+  opacity:0;
+  transition:0.4s;
+}
+
+.icons i{
+  background:#f4e1c1;
+  color:#6b3e12;
+  padding:12px;
+  border-radius:50%;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.icons i:hover{
+  background:#6b3e12;
+  color:white;
+}
+
+.img-box:hover .icons{
+  opacity:1;
+}
+
+.content{
+  text-align:left;
+  margin-top:10px;
+}
+
+.content h3{
+  font-size:16px;
+  color:#6b3e12;
+}
+
+.content p{
+  font-size:14px;
+  margin-top:5px;
+}
+
+
+
+
+
+
+/* Google Font for Stylish Text */
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Playfair+Display:ital@1&display=swap');
+
+.team-section {
+    padding: 50px 20px;
+    text-align: center;
+    background-color: #ffffff;
+}
+
+.team-title {
+    /* font-family: 'Dancing Script', cursive; */
+    font-size: 40px;
+    color: #634221; 
+    margin-bottom: 40px;
+}
+
+.team-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.team-card {
+    flex: 1;
+    min-width: 200px;
+    max-width: 250px;
+    transition: transform 0.3s ease;
+}
+
+/* Image Circular Border Styling */
+.image-wrapper {
+    width: 180px;
+    height: 180px;
+    margin: 0 auto 15px;
+    border-radius: 50%;
+    border: 5px solid #634221; /* Brown Border */
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.image-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Names and Designations */
+.team-card h3 {
+    /* font-family: 'Playfair Display', serif; */
+    font-size: 18px;
+    color: #634221;
+    margin: 10px 0 5px;
+}
+
+.team-card p {
+    /* font-family: 'Dancing Script', cursive; */
+    font-size: 16px;
+    color: #bfa07a; /* Goldenish Brown */
+}
+
+/* --- HOVER EFFECTS --- */
+.team-card:hover {
+    transform: translateY(-10px); /* Card thoda upar uthega */
+}
+
+.team-card:hover .image-wrapper {
+    border-color: #bfa07a; /* Hover par border color change */
+    box-shadow: 0px 10px 20px rgba(0,0,0,0.1);
+}
+
+.team-card:hover img {
+    transform: scale(1.1); /* Image halki si zoom hogi */
+    transition: 0.5s;
+}
+
+/* Responsive Setting */
+@media (max-width: 768px) {
+    .team-container {
+        gap: 20px;
+    }
+    .image-wrapper {
+        width: 150px;
+        height: 150px;
+    }
+}
+
+
+
+
+
+
+
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Poppins:wght@300;400&display=swap');
+
+body { font-family: 'Poppins', sans-serif; margin: 0; padding: 0; color: #333; }
+
+/* Global Styling */
+h2, .info-text h3 { color: #634221; font-size: 35px; }
+
+/* Info Section */
+.info-section { padding: 60px 10%; background: #fff; }
+.info-header { text-align: center; margin-bottom: 40px; }
+.info-container { display: flex; align-items: center; gap: 40px; flex-wrap: wrap; }
+.info-image, .info-text { flex: 1; min-width: 300px; }
+.info-image img { width: 100%; border-radius: 5px; transition: 0.4s; }
+.info-image img:hover { transform: scale(1.02); box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+
+/* Team Section */
+.team-section { padding: 60px 10%; text-align: center; background: #fff; }
+.team-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 30px; }
+.team-member { flex: 1; min-width: 200px; max-width: 250px; transition: 0.3s; }
+
+.img-box {
+    width: 200px; height: 200px; margin: 0 auto 15px;
+    border: 6px solid #634221; border-radius: 50%;
+    overflow: hidden; transition: 0.4s;
+}
+.img-box img { width: 100%; height: 100%; object-fit: cover; }
+
+.team-member h4 { margin: 10px 0 5px; color: #634221; font-family: 'Dancing Script', cursive; font-size: 22px; }
+.team-member span { color: #bfa07a; font-size: 14px; font-weight: bold; }
+
+/* --- Hover Effects --- */
+.team-member:hover .img-box {
+    transform: rotate(5deg) scale(1.05);
+    border-color: #bfa07a;
+}
+.team-member:hover h4 { color: #bfa07a; }
+
+/* Responsive */
+@media (max-width: 768px) {
+    .info-container { flex-direction: column; }
+    .img-box { width: 160px; height: 160px; }
+}
